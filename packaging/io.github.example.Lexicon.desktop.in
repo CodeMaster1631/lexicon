@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Lexicon
+GenericName=Dictionary
+Comment=Open the Lexicon dictionary
+Exec=@FULL_BINDIR@/lexicon
+Icon=accessories-dictionary-symbolic
+Terminal=false
+Categories=Utility;Dictionary;

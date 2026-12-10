@@ -1,0 +1,11 @@
+[oewn]
+id = "oewn"
+name = "Open English WordNet"
+version = "2025"
+language = "en"
+format = "WN-LMF 1.3 (gzip)"
+url = "https://en-word.net/downloads/english-wordnet-2025.xml.gz"
+sha256 = "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe"
+license = "CC-BY-4.0 AND WordNet"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+attribution = "Open English WordNet contributors and Princeton University WordNet"

@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=io.github.example.Lexicon.Runner
+Exec=@FULL_BINDIR@/lexicon-runner --app @FULL_BINDIR@/lexicon

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: CC0-1.0. Synthetic lookup data for tests. -->
+<LexicalResource>
+  <Lexicon id="fixture" version="1" language="en" license="https://creativecommons.org/publicdomain/zero/1.0/">
+    <LexicalEntry id="bat-n">
+      <Lemma writtenForm="Bat" partOfSpeech="n">
+        <Pronunciation variety="US">bæt</Pronunciation>
+        <Pronunciation variety="GB">bat</Pronunciation>
+      </Lemma>
+      <Form writtenForm="bats"/>
+      <Sense id="bat-n-1" synset="tool">
+        <SenseExample>Fixture example for this sense.</SenseExample>
+      </Sense>
+      <Sense id="bat-n-2" synset="animal"/>
+    </LexicalEntry>
+    <LexicalEntry id="bat-v">
+      <Lemma writtenForm="bat" partOfSpeech="v"/>
+      <Sense id="bat-v-1" synset="swing"/>
+    </LexicalEntry>
+    <LexicalEntry id="batter-v">
+      <Lemma writtenForm="batter" partOfSpeech="v"/>
+      <Form writtenForm="bat"/>
+      <Sense id="batter-v-1" synset="strike"/>
+    </LexicalEntry>
+    <LexicalEntry id="batfish-n">
+      <Lemma writtenForm="batfish" partOfSpeech="n"/>
+      <Sense id="batfish-n-1" synset="fish"/>
+    </LexicalEntry>
+    <LexicalEntry id="club-n">
+      <Lemma writtenForm="club" partOfSpeech="n"/>
+      <Sense id="club-n-1" synset="tool"/>
+    </LexicalEntry>
+    <LexicalEntry id="take-off-v">
+      <Lemma writtenForm="take off" partOfSpeech="v"/>
+      <Form writtenForm="took off"/>
+      <Sense id="take-off-v-1" synset="depart"/>
+    </LexicalEntry>
+    <LexicalEntry id="cafe-n">
+      <Lemma writtenForm="Café" partOfSpeech="n"/>
+      <Sense id="cafe-n-1" synset="place"/>
+    </LexicalEntry>
+    <Synset id="tool" partOfSpeech="n">
+      <Definition>Fixture definition for a tool &amp; its use.</Definition>
+      <Definition>Alternate fixture definition.</Definition>
+      <Example>Shared fixture example.</Example>
+    </Synset>
+    <Synset id="animal" partOfSpeech="n"><Definition>Fixture definition for an animal.</Definition></Synset>
+    <Synset id="swing" partOfSpeech="v"><Definition>Fixture definition for swinging.</Definition></Synset>
+    <Synset id="strike" partOfSpeech="v"><Definition>Fixture definition for striking.</Definition></Synset>
+    <Synset id="fish" partOfSpeech="n"><Definition>Fixture definition for a fish.</Definition></Synset>
+    <Synset id="depart" partOfSpeech="v"><Definition>Fixture definition for departure.</Definition></Synset>
+    <Synset id="place" partOfSpeech="n"><Definition>Fixture definition for a café.</Definition></Synset>
+  </Lexicon>
+</LexicalResource>
